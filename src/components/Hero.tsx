@@ -8,14 +8,14 @@ export default function Hero() {
         <Reveal className="hero-copy">
           <p className="availability"><span className="status-dot" aria-hidden="true" /><span>Open to Junior Frontend and React Developer opportunities</span></p>
           <p className="eyebrow">HELLO, I’M HABEEB KEHINDE</p>
-          <h1 id="hero-title">I build thoughtful, responsive web experiences<span aria-hidden="true">.</span></h1>
-          <p className="hero-lede">Junior Frontend Developer working with React, JavaScript and TypeScript. I turn practical problems into clear, accessible interfaces—and bring a Geographic Information Systems background to data-rich and environmental projects.</p>
+          <h1 id="hero-title">Junior Frontend Developer building thoughtful web experiences<span aria-hidden="true">.</span></h1>
+          <p className="hero-lede">I build responsive interfaces with React, JavaScript and TypeScript. My Geographic Information Systems and environmental background brings an analytical perspective to data-rich and environmental projects.</p>
           <div className="hero-actions">
             <a className="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
-            <a className="button button-secondary" href="https://habcvhtml.netlify.app/" target="_blank" rel="noopener noreferrer">View my CV <ArrowUpRight size={16} aria-hidden="true" /></a>
+            <a className="button button-secondary" href="https://habcvhtml.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="View my CV (opens in a new tab)">View my CV <ArrowUpRight size={16} aria-hidden="true" /></a>
             <a className="button button-secondary" href="mailto:Habkenny2@gmail.com">Contact me <ArrowDownRight size={16} aria-hidden="true" /></a>
           </div>
-          <div className="hero-meta"><span><span className="meta-icon" aria-hidden="true">⌖</span>Sheffield, United Kingdom</span><span><span className="meta-icon" aria-hidden="true">&lt;/&gt;</span>React · TypeScript · JavaScript</span></div>
+          <div className="hero-meta"><span><span className="meta-icon" aria-hidden="true">⌖</span>Sheffield, United Kingdom</span><span><span className="meta-icon" aria-hidden="true">&lt;/&gt;</span>React · JavaScript · TypeScript</span></div>
         </Reveal>
         <Reveal className="hero-panel" delay={120}>
           <div className="panel-topline"><span>BUILD / LEARN / IMPROVE</span><span className="panel-mark">HK.</span></div>

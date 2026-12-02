@@ -15,8 +15,8 @@ export default function About() {
         <Reveal delay={100}>
           <div className="about-copy">
             <p className="about-lede">I’m Habeeb Kehinde, a frontend developer who enjoys turning practical needs into approachable digital products.</p>
-            <p>My work centres on React, JavaScript and TypeScript, from reusable components and responsive layouts to application flows and iterative debugging. Across my GitHub projects, I have explored productivity tools, healthcare interfaces, e-commerce, event planning, education and analytics dashboards.</p>
-            <p>Before focusing on software, I built a foundation in environmental management and Geographic Information Systems. That experience continues to inform my interest in geospatial applications, environmental monitoring and useful data experiences.</p>
+            <p>My work centres on React, JavaScript and TypeScript, from reusable components and responsive layouts to application flows and iterative debugging. My projects explore productivity, healthcare, e-commerce, event planning, education and analytics.</p>
+            <p>Before focusing on software, I built a foundation in environmental management and Geographic Information Systems. That experience informs my interest in geospatial applications, environmental monitoring and useful data experiences.</p>
             <a className="text-link" href="#experience">Explore my experience <span aria-hidden="true">→</span></a>
           </div>
         </Reveal>

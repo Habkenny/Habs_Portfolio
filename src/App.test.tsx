@@ -1,22 +1,24 @@
-import { describe, expect, it } from 'vitest'
-import { render, screen } from '@testing-library/react'
+import { afterEach, describe, expect, it } from 'vitest'
+import { cleanup, render, within } from '@testing-library/react'
 import App from './App'
+
+afterEach(() => cleanup())
 
 describe('Portfolio application', () => {
   it('renders the application without crashing', () => {
-    render(<App />)
-    expect(document.body).toBeInTheDocument()
+    const { container } = render(<App />)
+    expect(container.querySelector('main')).toBeInTheDocument()
   })
 
-  it('positions Habeeb as a frontend developer', () => {
-    render(<App />)
-    expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(/thoughtful, responsive web experiences/i)
-    expect(document.querySelector('.availability')).toHaveTextContent(/Junior Frontend and React Developer/i)
+  it('positions Habeeb as a junior frontend developer', () => {
+    const { container } = render(<App />)
+    expect(within(container).getByRole('heading', { level: 1 })).toHaveTextContent(/Junior Frontend Developer/i)
+    expect(container.querySelector('.availability')).toHaveTextContent(/Junior Frontend and React Developer/i)
   })
 
-  it('renders primary navigation and selected projects', () => {
-    render(<App />)
-    expect(screen.getByRole('navigation', { name: 'Main navigation' })).toBeInTheDocument()
-    expect(document.querySelectorAll('.project-card').length).toBeGreaterThan(0)
+  it('renders navigation and selected project cards', () => {
+    const { container } = render(<App />)
+    expect(within(container).getByRole('navigation', { name: 'Main navigation' })).toBeInTheDocument()
+    expect(container.querySelectorAll('.project-card').length).toBeGreaterThan(0)
   })
 })
