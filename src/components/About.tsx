@@ -14,8 +14,8 @@ export default function About() {
         <Reveal><SectionHeading eyebrow="ABOUT ME" title="Software, data and the environment." /></Reveal>
         <Reveal delay={100}>
           <div className="about-copy">
-            <p className="about-lede">I’m Habeeb Kehinde, a frontend developer who enjoys turning practical needs into approachable digital products.</p>
-            <p>My work centres on React, JavaScript and TypeScript, from reusable components and responsive layouts to application flows and iterative debugging. My projects explore productivity, healthcare, e-commerce, event planning, education and analytics.</p>
+            <p className="about-lede">I’m Habeeb Kehinde, a full-stack developer who enjoys turning practical needs into approachable digital products.</p>
+            <p>My work centres on React, TypeScript, JavaScript, Node.js and Express, from reusable interfaces to backend routes and REST API integration. I focus on readable code, accessible user flows and practical problem-solving. My projects explore productivity, healthcare, education and hospitality.</p>
             <p>Before focusing on software, I built a foundation in environmental management and Geographic Information Systems. That experience informs my interest in geospatial applications, environmental monitoring and useful data experiences.</p>
             <a className="text-link" href="#experience">Explore my experience <span aria-hidden="true">→</span></a>
           </div>
