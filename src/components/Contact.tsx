@@ -28,7 +28,7 @@ export default function Contact() {
     <section id="contact" className="section-pad contact-section" aria-labelledby="contact-title">
       <div className="container contact-layout">
         <div className="contact-intro">
-          <Reveal><SectionHeading headingId="contact-title" eyebrow="GET IN TOUCH" title="Have a role or project in mind?" description="I’m open to Junior Frontend Developer opportunities, collaborations and interesting web projects. Send me a message and let’s connect." /></Reveal>
+          <Reveal><SectionHeading headingId="contact-title" eyebrow="GET IN TOUCH" title="Have a role or project in mind?" description="I’m open to frontend and full-stack software engineering opportunities, collaborations and interesting web projects. Send me a message and let’s connect." /></Reveal>
           <Reveal delay={100}>
             <div className="contact-links">
               <a className="contact-row" href="mailto:Habkenny2@gmail.com"><span><small>EMAIL</small><strong>Habkenny2@gmail.com</strong></span><span className="contact-arrow" aria-hidden="true">↗</span></a>
