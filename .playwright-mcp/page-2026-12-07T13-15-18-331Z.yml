@@ -1,0 +1,535 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - navigation "Main navigation" [ref=e4]:
+      - link "Habeeb Kehinde home" [ref=e5] [cursor=pointer]:
+        - /url: "#home"
+        - text: Habeeb
+      - generic [ref=e6]:
+        - link "Projects" [ref=e7] [cursor=pointer]:
+          - /url: "#projects"
+        - link "About" [ref=e8] [cursor=pointer]:
+          - /url: "#about"
+        - link "Skills" [ref=e9] [cursor=pointer]:
+          - /url: "#skills"
+        - link "Experience" [ref=e10] [cursor=pointer]:
+          - /url: "#experience"
+        - link "Education" [ref=e11] [cursor=pointer]:
+          - /url: "#education"
+        - link "Certificates" [ref=e12] [cursor=pointer]:
+          - /url: "#certificates"
+        - link "Contact" [ref=e13] [cursor=pointer]:
+          - /url: "#contact"
+        - link "Let’s talk" [ref=e14] [cursor=pointer]:
+          - /url: "#contact"
+          - text: Let’s talk ↗
+  - main [ref=e15]:
+    - region "Junior Frontend Developer building thoughtful web experiences" [ref=e16]:
+      - generic [ref=e17]:
+        - generic [ref=e18]:
+          - paragraph [ref=e19]:
+            - generic [ref=e21]: Open to Junior Frontend and React Developer opportunities
+          - paragraph [ref=e22]: HELLO, I’M HABEEB KEHINDE
+          - heading "Junior Frontend Developer building thoughtful web experiences" [level=1] [ref=e23]: Junior Frontend Developer building thoughtful web experiences.
+          - paragraph [ref=e24]: I build responsive interfaces with React, JavaScript and TypeScript. My Geographic Information Systems and environmental background brings an analytical perspective to data-rich and environmental projects.
+          - generic [ref=e25]:
+            - link "Explore my work" [ref=e26] [cursor=pointer]:
+              - /url: "#projects"
+              - text: Explore my work
+              - generic [aria-hidden] [ref=e27]: ↘
+            - link "View my CV (opens in a new tab)" [ref=e28] [cursor=pointer]:
+              - /url: https://habcvhtml.netlify.app/
+              - text: View my CV
+            - link "Contact me" [ref=e32] [cursor=pointer]:
+              - /url: mailto:habkenny2@gmail.com
+          - generic [ref=e36]:
+            - generic [ref=e37]: ⌖Sheffield, United Kingdom
+            - generic [ref=e38]: </>React · JavaScript · TypeScript
+        - generic [ref=e39]:
+          - generic [ref=e40]:
+            - generic [ref=e41]: BUILD / LEARN / IMPROVE
+            - generic [ref=e42]: HK.
+          - generic [aria-hidden] [ref=e43]:
+            - generic [ref=e46]: </>
+            - generic [ref=e47]: React
+            - generic [ref=e48]: TypeScript
+            - generic [ref=e49]: GIS + Data
+          - generic [ref=e50]:
+            - generic [ref=e51]: Interfaces with purpose
+            - generic [ref=e52]: FRONTEND + GIS
+      - generic [aria-hidden] [ref=e53]: Scroll to explore
+    - region "Projects built around practical ideas." [ref=e55]:
+      - generic [ref=e56]:
+        - generic [ref=e58]:
+          - paragraph [ref=e59]: SELECTED WORK
+          - heading "Projects built around practical ideas." [level=2] [ref=e60]
+          - paragraph [ref=e61]: A curated selection of projects across productivity, healthcare, e-commerce, events, analytics and education. Descriptions and technology labels are kept to repository information; open the source for implementation details.
+        - generic [ref=e62]:
+          - article [ref=e64]:
+            - generic [aria-hidden] [ref=e66]:
+              - generic [ref=e67]: Desktop productivity
+              - generic [ref=e72]:
+                - generic [ref=e73]: PROJECT 01
+                - strong [ref=e74]: FocusDesk
+                - generic [ref=e75]: TypeScript
+            - generic [ref=e77]:
+              - paragraph [ref=e78]: Desktop productivity
+              - heading "FocusDesk" [level=3] [ref=e79]
+              - paragraph [ref=e80]: A productivity-focused desktop application project built with TypeScript.
+              - list "FocusDesk technologies" [ref=e81]:
+                - listitem [ref=e82]: TypeScript
+              - link "View FocusDesk source code on GitHub in a new tab" [ref=e84] [cursor=pointer]:
+                - /url: https://github.com/Habkenny/FocusDesk
+                - text: Source code
+          - article [ref=e90]:
+            - generic [aria-hidden] [ref=e92]:
+              - generic [ref=e93]: Healthcare technology
+              - generic [ref=e98]:
+                - generic [ref=e99]: PROJECT 02
+                - strong [ref=e100]: MedSmart Pro
+                - generic [ref=e101]: TypeScript
+            - generic [ref=e103]:
+              - paragraph [ref=e104]: Healthcare technology
+              - heading "MedSmart Pro" [level=3] [ref=e105]
+              - paragraph [ref=e106]: A TypeScript project in the healthcare technology space.
+              - list "MedSmart Pro technologies" [ref=e107]:
+                - listitem [ref=e108]: TypeScript
+              - link "View MedSmart Pro source code on GitHub in a new tab" [ref=e110] [cursor=pointer]:
+                - /url: https://github.com/Habkenny/MedSmart-Pro
+                - text: Source code
+          - article [ref=e116]:
+            - img "Saalify interface screenshot" [ref=e118]
+            - generic [ref=e119]:
+              - paragraph [ref=e120]: E-commerce platform
+              - heading "Saalify" [level=3] [ref=e121]
+              - paragraph [ref=e122]: A storefront concept with a shopping-focused hero and clear paths into product collections.
+              - list "Saalify technologies" [ref=e123]:
+                - listitem [ref=e124]: HTML
+              - generic [ref=e125]:
+                - link "Open Saalify live demo in a new tab" [ref=e126] [cursor=pointer]:
+                  - /url: https://saalify-modern-e-commerce-platform.vercel.app/
+                  - text: Live demo
+                - link "View Saalify source code on GitHub in a new tab" [ref=e131] [cursor=pointer]:
+                  - /url: https://github.com/Habkenny/Saalify---Modern-E-Commerce-Platform
+                  - text: Source code
+          - article [ref=e137]:
+            - generic [aria-hidden] [ref=e139]:
+              - generic [ref=e140]: Event planning
+              - generic [ref=e145]:
+                - generic [ref=e146]: PROJECT 04
+                - strong [ref=e147]: Conference Event Planner
+                - generic [ref=e148]: JavaScript
+            - generic [ref=e150]:
+              - paragraph [ref=e151]: Event planning
+              - heading "Conference Event Planner" [level=3] [ref=e152]
+              - paragraph [ref=e153]: A JavaScript project focused on conference and event planning.
+              - list "Conference Event Planner technologies" [ref=e154]:
+                - listitem [ref=e155]: JavaScript
+              - link "View Conference Event Planner source code on GitHub in a new tab" [ref=e157] [cursor=pointer]:
+                - /url: https://github.com/Habkenny/conference_event_planner
+                - text: Source code
+          - article [ref=e163]:
+            - img "Vue SaaS Analytics Dashboard interface screenshot" [ref=e165]
+            - generic [ref=e166]:
+              - paragraph [ref=e167]: Analytics dashboard
+              - heading "Vue SaaS Analytics Dashboard" [level=3] [ref=e168]
+              - paragraph [ref=e169]: A SaaS dashboard concept with recurring-revenue, retention, activity and churn metrics alongside trend charts.
+              - list "Vue SaaS Analytics Dashboard technologies" [ref=e170]:
+                - listitem [ref=e171]: Vue
+              - generic [ref=e172]:
+                - link "Open Vue SaaS Analytics Dashboard live demo in a new tab" [ref=e173] [cursor=pointer]:
+                  - /url: https://vue-saa-s-analytics-dashboard.vercel.app/
+                  - text: Live demo
+                - link "View Vue SaaS Analytics Dashboard source code on GitHub in a new tab" [ref=e178] [cursor=pointer]:
+                  - /url: https://github.com/Habkenny/VueSaaSAnalyticsDashboard
+                  - text: Source code
+          - article [ref=e184]:
+            - img "Job Board Website interface screenshot" [ref=e186]
+            - generic [ref=e187]:
+              - paragraph [ref=e188]: Job discovery
+              - heading "Job Board Website" [level=3] [ref=e189]
+              - paragraph [ref=e190]: A job discovery interface with keyword search, filters, sorting, bookmarks and grid/list display controls.
+              - list "Job Board Website technologies" [ref=e191]:
+                - listitem [ref=e192]: JavaScript
+              - generic [ref=e193]:
+                - link "Open Job Board Website live demo in a new tab" [ref=e194] [cursor=pointer]:
+                  - /url: https://habkenny.github.io/JobBoardWebsite/
+                  - text: Live demo
+                - link "View Job Board Website source code on GitHub in a new tab" [ref=e199] [cursor=pointer]:
+                  - /url: https://github.com/Habkenny/JobBoardWebsite
+                  - text: Source code
+        - group [ref=e204]:
+          - generic "Explore 4 more projects" [ref=e205] [cursor=pointer]
+        - generic [ref=e209]:
+          - paragraph [ref=e210]: Explore more experiments and repositories on GitHub.
+          - link "Explore GitHub" [ref=e211] [cursor=pointer]:
+            - /url: https://github.com/Habkenny
+    - generic [ref=e215]:
+      - generic [ref=e216]:
+        - generic [ref=e218]:
+          - paragraph [ref=e219]: ABOUT ME
+          - heading "Software, data and the environment." [level=2] [ref=e220]
+        - generic [ref=e222]:
+          - paragraph [ref=e223]: I’m Habeeb Kehinde, a frontend developer who enjoys turning practical needs into approachable digital products.
+          - paragraph [ref=e224]: My work centres on React, JavaScript and TypeScript, from reusable components and responsive layouts to application flows and iterative debugging. My projects explore productivity, healthcare, e-commerce, event planning, education and analytics.
+          - paragraph [ref=e225]: Before focusing on software, I built a foundation in environmental management and Geographic Information Systems. That experience informs my interest in geospatial applications, environmental monitoring and useful data experiences.
+          - link "Explore my experience" [ref=e226] [cursor=pointer]:
+            - /url: "#experience"
+            - text: Explore my experience
+            - generic [aria-hidden] [ref=e227]: →
+      - generic [ref=e228]:
+        - generic [ref=e229]:
+          - text: "01"
+          - heading "User-first interfaces" [level=3] [ref=e230]
+          - paragraph [ref=e231]: Responsive layouts, clear interactions and accessibility considered from the start.
+        - generic [ref=e232]:
+          - text: "02"
+          - heading "Useful, maintainable code" [level=3] [ref=e233]
+          - paragraph [ref=e234]: Reusable components and thoughtful implementation for practical products.
+        - generic [ref=e235]:
+          - text: "03"
+          - heading "Cross-disciplinary thinking" [level=3] [ref=e236]
+          - paragraph [ref=e237]: Combining software, GIS and environmental knowledge to approach data problems.
+    - generic [ref=e239]:
+      - generic [ref=e241]:
+        - paragraph [ref=e242]: TOOLKIT
+        - heading "The tools I use to build." [level=2] [ref=e243]
+        - paragraph [ref=e244]: A practical skill set developed through independent projects, frontend placements, full-stack training and geospatial work.
+      - generic [ref=e245]:
+        - generic [ref=e246]:
+          - generic [ref=e247]:
+            - generic [ref=e248]: "01"
+            - generic [aria-hidden] [ref=e249]: ↗
+          - heading "Frontend development" [level=3] [ref=e250]
+          - paragraph [ref=e251]: Building and styling responsive user interfaces
+          - list [ref=e252]:
+            - listitem [ref=e253]: React
+            - listitem [ref=e254]: TypeScript
+            - listitem [ref=e255]: JavaScript
+            - listitem [ref=e256]: HTML5
+            - listitem [ref=e257]: CSS3
+            - listitem [ref=e258]: Vue.js
+            - listitem [ref=e259]: Responsive design
+            - listitem [ref=e260]: Reusable components
+            - listitem [ref=e261]: React hooks
+            - listitem [ref=e262]: Accessibility fundamentals
+        - generic [ref=e263]:
+          - generic [ref=e264]:
+            - generic [ref=e265]: "02"
+            - generic [aria-hidden] [ref=e266]: ↗
+          - heading "Application features" [level=3] [ref=e267]
+          - paragraph [ref=e268]: Interactive behaviour and browser-side workflows
+          - list [ref=e269]:
+            - listitem [ref=e270]: Forms and validation
+            - listitem [ref=e271]: Filtering
+            - listitem [ref=e272]: Local persistence
+            - listitem [ref=e273]: State management
+            - listitem [ref=e274]: PWA concepts
+            - listitem [ref=e275]: Data visualisation
+            - listitem [ref=e276]: Third-party service integration
+        - generic [ref=e277]:
+          - generic [ref=e278]:
+            - generic [ref=e279]: "03"
+            - generic [aria-hidden] [ref=e280]: ↗
+          - heading "Backend foundations" [level=3] [ref=e281]
+          - paragraph [ref=e282]: Continuing full-stack training and project exploration
+          - list [ref=e283]:
+            - listitem [ref=e284]: Node.js
+            - listitem [ref=e285]: Databases
+            - listitem [ref=e286]: REST API concepts
+            - listitem [ref=e287]: MERN-stack concepts
+            - listitem [ref=e288]: Python
+        - generic [ref=e289]:
+          - generic [ref=e290]:
+            - generic [ref=e291]: "04"
+            - generic [aria-hidden] [ref=e292]: ↗
+          - heading "GIS and environmental data" [level=3] [ref=e293]
+          - paragraph [ref=e294]: Geospatial tools and field-data workflows
+          - list [ref=e295]:
+            - listitem [ref=e296]: ArcGIS Survey123
+            - listitem [ref=e297]: QGIS
+            - listitem [ref=e298]: PostgreSQL
+            - listitem [ref=e299]: PostGIS
+            - listitem [ref=e300]: Environmental monitoring
+            - listitem [ref=e301]: Spatial geodatabases
+        - generic [ref=e302]:
+          - generic [ref=e303]:
+            - generic [ref=e304]: "05"
+            - generic [aria-hidden] [ref=e305]: ↗
+          - heading "Tools and workflow" [level=3] [ref=e306]
+          - paragraph [ref=e307]: Version control, debugging and iterative delivery
+          - list [ref=e308]:
+            - listitem [ref=e309]: Git
+            - listitem [ref=e310]: GitHub
+            - listitem [ref=e311]: npm
+            - listitem [ref=e312]: Vite
+            - listitem [ref=e313]: Debugging
+            - listitem [ref=e314]: Responsive testing
+            - listitem [ref=e315]: Iterative development
+    - region "Work experience and career journey" [ref=e316]:
+      - generic [ref=e317]:
+        - generic [ref=e319]:
+          - paragraph [ref=e320]: EXPERIENCE
+          - heading "A career across software and environmental data." [level=2] [ref=e321]
+          - paragraph [ref=e322]: Frontend development, geospatial work and environmental programmes have shaped a practical, analytical approach to solving problems.
+        - generic [ref=e323]:
+          - generic [ref=e324]:
+            - generic [ref=e325]: Feb 2026 — Jul 2026
+            - article [ref=e327]:
+              - heading "Frontend Developer Volunteer" [level=3] [ref=e328]
+              - paragraph [ref=e329]: The Owen Smith Charitable Trust
+              - list [ref=e330]:
+                - listitem [ref=e331]: Developed responsive React interface components aligned with charity project requirements.
+                - listitem [ref=e332]: Investigated implementation issues and iteratively improved usability across screen sizes.
+                - listitem [ref=e333]: Used Git and GitHub to maintain version-controlled project changes.
+          - generic [ref=e334]:
+            - generic [ref=e335]: Jan 2026 — Jul 2026
+            - article [ref=e337]:
+              - heading "Frontend Developer Intern" [level=3] [ref=e338]
+              - paragraph [ref=e339]: HOPN UG
+              - paragraph [ref=e340]: Remote · Germany
+              - list [ref=e341]:
+                - listitem [ref=e342]: Implemented React application features from assigned requirements.
+                - listitem [ref=e343]: Built reusable interface components and application flows with React and TypeScript.
+                - listitem [ref=e344]: Troubleshot frontend issues and supported iterative testing and code improvements.
+          - generic [ref=e345]:
+            - generic [ref=e346]: Jan 2024 — Present
+            - article [ref=e348]:
+              - heading "Independent Frontend & Full-Stack Developer" [level=3] [ref=e349]
+              - paragraph [ref=e350]: Independent Software Projects
+              - list [ref=e351]:
+                - listitem [ref=e352]: Designed responsive web, PWA and desktop interfaces using React, JavaScript and TypeScript.
+                - listitem [ref=e353]: Built reusable components and application flows, with hooks and state-management solutions.
+                - listitem [ref=e354]: Implemented validation, filtering, local persistence and API integrations across projects.
+                - listitem [ref=e355]: Improved usability through debugging, responsive design and accessibility-focused refinements.
+          - generic [ref=e356]:
+            - generic [ref=e357]: Apr 2023 — Jun 2023
+            - article [ref=e359]:
+              - heading "GIS Intern" [level=3] [ref=e360]
+              - paragraph [ref=e361]: Ogun State Ministry of Environment
+              - paragraph [ref=e362]: Remote · Nigeria
+              - list [ref=e363]:
+                - listitem [ref=e364]: Automated environmental monitoring and field-data collection workflows with ArcGIS Survey123.
+                - listitem [ref=e365]: Designed a spatial geodatabase using QGIS, PostgreSQL and PostGIS.
+          - generic [ref=e366]:
+            - generic [ref=e367]: Apr 2022 — Sep 2022
+            - article [ref=e369]:
+              - heading "Environmental & Social Safeguard Officer" [level=3] [ref=e370]
+              - paragraph [ref=e371]: Ogun State Covid-19 Emergency Response (OG-CARES)
+              - paragraph [ref=e372]: Nigeria
+              - list [ref=e373]:
+                - listitem [ref=e374]: Conducted environmental and social impact assessments to identify and address programme risks.
+                - listitem [ref=e375]: Supported inclusion, environmental sanitation, waste-management, pest-control and carbon-reduction initiatives.
+          - generic [ref=e376]:
+            - generic [ref=e377]: Jan 2017 — Jan 2023
+            - article [ref=e379]:
+              - heading "Scientific Officer" [level=3] [ref=e380]
+              - paragraph [ref=e381]: Ogun State Ministry of Environment
+              - paragraph [ref=e382]: Nigeria
+              - list [ref=e383]:
+                - listitem [ref=e384]: Conducted Environmental Impact Assessments and contributed to environmental policy implementation.
+                - listitem [ref=e385]: Supported pollution-control, biodiversity-conservation and watershed-protection programmes.
+                - listitem [ref=e386]: Contributed to climate-change mitigation and carbon-reduction initiatives.
+    - region "A foundation in data, environment and technology." [ref=e387]:
+      - generic [ref=e388]:
+        - generic [ref=e390]:
+          - paragraph [ref=e391]: EDUCATION
+          - heading "A foundation in data, environment and technology." [level=2] [ref=e392]
+          - paragraph [ref=e393]: My academic background in GIS and environmental science strengthens my approach to spatial data, analytical thinking and solving practical problems through software.
+        - generic [ref=e394]:
+          - generic [ref=e395]:
+            - paragraph [ref=e396]: POSTGRADUATE DEGREE
+            - heading "MSc Geographic Information Systems (GIS)" [level=3] [ref=e397]
+            - paragraph [ref=e398]: Sheffield Hallam University, Sheffield, United Kingdom
+            - paragraph [ref=e399]: 2022 — 2023
+            - list "Areas of study" [ref=e400]:
+              - listitem [ref=e401]: GIS
+              - listitem [ref=e402]: ArcGIS
+              - listitem [ref=e403]: QGIS
+              - listitem [ref=e404]: ENVI
+              - listitem [ref=e405]: ArcMap
+          - generic [ref=e406]:
+            - paragraph [ref=e407]: UNDERGRADUATE DEGREE
+            - heading "BSc Environmental Management & Toxicology" [level=3] [ref=e408]
+            - paragraph [ref=e409]: Federal University of Agriculture, Abeokuta (FUNAAB), Nigeria
+            - paragraph [ref=e410]: Graduated January 2014
+            - list "Areas of study" [ref=e411]:
+              - listitem [ref=e412]: Environmental Management
+              - listitem [ref=e413]: Climate Change
+              - listitem [ref=e414]: Ozone Layer Depletion
+              - listitem [ref=e415]: Geographical Data
+    - generic [ref=e417]:
+      - generic [ref=e419]:
+        - paragraph [ref=e420]: CONTINUED LEARNING
+        - heading "Certificates & professional development." [level=2] [ref=e421]
+        - paragraph [ref=e422]: Verified credentials from IBM, Coursera and SkillsBuild, plus degree certificates.
+      - generic [ref=e423]:
+        - article [ref=e425]:
+          - generic [ref=e426]:
+            - heading "MSc Geographical Information System (GIS)" [level=3] [ref=e427]
+            - paragraph [ref=e428]: Sheffield Hallam University, Sheffield, United Kingdom
+            - paragraph [ref=e429]: October 2023
+            - 'link "View image certificate: MSc Geographical Information System (GIS)" [ref=e431] [cursor=pointer]':
+              - /url: /certificates/MSc_Cert.jpg
+              - text: View image certificate
+              - generic [aria-hidden] [ref=e432]: ↗
+        - article [ref=e434]:
+          - generic [ref=e435]:
+            - heading "BSc Environmental Management & Toxicology" [level=3] [ref=e436]
+            - paragraph [ref=e437]: Federal University of Agriculture, Abeokuta (FUNAAB), Nigeria
+            - paragraph [ref=e438]: January 2014
+            - 'link "View PDF certificate: BSc Environmental Management & Toxicology" [ref=e440] [cursor=pointer]':
+              - /url: /certificates/Kehinde_BScCert.pdf
+              - text: View PDF certificate
+              - generic [aria-hidden] [ref=e441]: ↗
+        - article [ref=e443]:
+          - generic [ref=e444]:
+            - heading "Introduction to Software Engineering" [level=3] [ref=e445]
+            - paragraph [ref=e446]: IBM / Coursera
+            - paragraph [ref=e447]: August 2026
+            - 'link "View PDF certificate: Introduction to Software Engineering" [ref=e449] [cursor=pointer]':
+              - /url: /certificates/Coursera%20SZHPXC6D4VIG.pdf
+              - text: View PDF certificate
+              - generic [aria-hidden] [ref=e450]: ↗
+        - article [ref=e452]:
+          - generic [ref=e453]:
+            - heading "Software Engineering Essentials" [level=3] [ref=e454]
+            - paragraph [ref=e455]: IBM / Coursera
+            - paragraph [ref=e456]: April 2026
+            - 'link "View image certificate: Software Engineering Essentials" [ref=e458] [cursor=pointer]':
+              - /url: /certificates/software-engineering-essentials.png
+              - text: View image certificate
+              - generic [aria-hidden] [ref=e459]: ↗
+        - article [ref=e461]:
+          - generic [ref=e462]:
+            - heading "Introduction to HTML, CSS, & JavaScript" [level=3] [ref=e463]
+            - paragraph [ref=e464]: IBM / Coursera
+            - paragraph [ref=e465]: April 2026
+            - 'link "View PDF certificate: Introduction to HTML, CSS, & JavaScript" [ref=e467] [cursor=pointer]':
+              - /url: /certificates/Coursera%20RHVWN66FZIO1.pdf
+              - text: View PDF certificate
+              - generic [aria-hidden] [ref=e468]: ↗
+        - article [ref=e470]:
+          - generic [ref=e471]:
+            - heading "Introduction to HTML, CSS, and JavaScript" [level=3] [ref=e472]
+            - paragraph [ref=e473]: IBM
+            - paragraph [ref=e474]: Skill badge
+            - 'link "View image certificate: Introduction to HTML, CSS, and JavaScript" [ref=e476] [cursor=pointer]':
+              - /url: /certificates/introduction-to-html-css-javascript.png
+              - text: View image certificate
+              - generic [aria-hidden] [ref=e477]: ↗
+        - article [ref=e479]:
+          - generic [ref=e480]:
+            - heading "Designing User Interfaces and Experiences (UI/UX)" [level=3] [ref=e481]
+            - paragraph [ref=e482]: IBM / Coursera
+            - paragraph [ref=e483]: October 2026
+            - 'link "View PDF certificate: Designing User Interfaces and Experiences (UI/UX)" [ref=e485] [cursor=pointer]':
+              - /url: /certificates/UIUX_Coursera%20BRJDM5X3P358.pdf
+              - text: View PDF certificate
+              - generic [aria-hidden] [ref=e486]: ↗
+        - article [ref=e488]:
+          - generic [ref=e489]:
+            - heading "Software Developer Career Guide and Interview Preparation" [level=3] [ref=e490]
+            - paragraph [ref=e491]: IBM / Coursera
+            - paragraph [ref=e492]: October 2026
+            - 'link "View PDF certificate: Software Developer Career Guide and Interview Preparation" [ref=e494] [cursor=pointer]':
+              - /url: /certificates/IBMDesign20261026-20-sfz8h6.pdf
+              - text: View PDF certificate
+              - generic [aria-hidden] [ref=e495]: ↗
+        - article [ref=e497]:
+          - generic [ref=e498]:
+            - heading "Getting Started with Git and GitHub" [level=3] [ref=e499]
+            - paragraph [ref=e500]: IBM / Coursera
+            - paragraph [ref=e501]: October 2026
+            - 'link "View PDF certificate: Getting Started with Git and GitHub" [ref=e503] [cursor=pointer]':
+              - /url: /certificates/Coursera%20405KKPF1O7PD-Git_Github.pdf
+              - text: View PDF certificate
+              - generic [aria-hidden] [ref=e504]: ↗
+        - article [ref=e506]:
+          - generic [ref=e507]:
+            - 'heading "Software Development with ChatGPT: Generating Code with AI" [level=3] [ref=e508]'
+            - paragraph [ref=e509]: IBM / Coursera
+            - paragraph [ref=e510]: April 2026
+            - 'link "View PDF certificate: Software Development with ChatGPT: Generating Code with AI" [ref=e512] [cursor=pointer]':
+              - /url: /certificates/Coursera%20TTMT4Y5JDOW0.pdf
+              - text: View PDF certificate
+              - generic [aria-hidden] [ref=e513]: ↗
+        - article [ref=e515]:
+          - generic [ref=e516]:
+            - heading "Developing Sites for the Web" [level=3] [ref=e517]
+            - paragraph [ref=e518]: IBM SkillsBuild
+            - paragraph [ref=e519]: February 2025
+            - 'link "View PDF certificate: Developing Sites for the Web" [ref=e521] [cursor=pointer]':
+              - /url: /certificates/IBM_dev_for_Web.pdf
+              - text: View PDF certificate
+              - generic [aria-hidden] [ref=e522]: ↗
+        - article [ref=e524]:
+          - generic [ref=e525]:
+            - heading "Web Development Basics" [level=3] [ref=e526]
+            - paragraph [ref=e527]: IBM SkillsBuild
+            - paragraph [ref=e528]: February 2025
+            - 'link "View PDF certificate: Web Development Basics" [ref=e530] [cursor=pointer]':
+              - /url: /certificates/IBM_Webdev.pdf
+              - text: View PDF certificate
+              - generic [aria-hidden] [ref=e531]: ↗
+        - article [ref=e533]:
+          - generic [ref=e534]:
+            - heading "What Is JavaScript? JavaScript Tutorial for Beginners" [level=3] [ref=e535]
+            - paragraph [ref=e536]: IBM SkillsBuild
+            - paragraph [ref=e537]: February 2025
+            - 'link "View PDF certificate: What Is JavaScript? JavaScript Tutorial for Beginners" [ref=e539] [cursor=pointer]':
+              - /url: /certificates/Ibm_JS.pdf
+              - text: View PDF certificate
+              - generic [aria-hidden] [ref=e540]: ↗
+    - region "Have a role or project in mind?" [ref=e541]:
+      - generic [ref=e542]:
+        - generic [ref=e543]:
+          - generic [ref=e545]:
+            - paragraph [ref=e546]: GET IN TOUCH
+            - heading "Have a role or project in mind?" [level=2] [ref=e547]
+            - paragraph [ref=e548]: I’m open to Junior Frontend Developer opportunities, collaborations and interesting web projects. Send me a message and let’s connect.
+          - generic [ref=e550]:
+            - link "EMAIL Habkenny2@gmail.com" [ref=e551] [cursor=pointer]:
+              - /url: mailto:Habkenny2@gmail.com
+              - generic [ref=e552]:
+                - generic [ref=e553]: EMAIL
+                - strong [ref=e554]: Habkenny2@gmail.com
+              - generic [aria-hidden] [ref=e555]: ↗
+            - link "GITHUB github.com/Habkenny" [ref=e556] [cursor=pointer]:
+              - /url: https://github.com/Habkenny
+              - generic [ref=e557]:
+                - generic [ref=e558]: GITHUB
+                - strong [ref=e559]: github.com/Habkenny
+              - generic [aria-hidden] [ref=e560]: ↗
+            - link "LINKEDIN Habeeb Kehinde" [ref=e561] [cursor=pointer]:
+              - /url: https://linkedin.com/in/habeeb-kehinde-b53740103
+              - generic [ref=e562]:
+                - generic [ref=e563]: LINKEDIN
+                - strong [ref=e564]: Habeeb Kehinde
+              - generic [aria-hidden] [ref=e565]: ↗
+        - generic [ref=e567]:
+          - paragraph [ref=e568]: Submitting opens your email app with a draft—nothing is sent by this website.
+          - generic [ref=e569]:
+            - generic [ref=e570]: Your name
+            - textbox "Your name" [ref=e571]
+          - generic [ref=e572]:
+            - generic [ref=e573]: Email address
+            - textbox "Email address" [ref=e574]
+          - generic [ref=e575]:
+            - generic [ref=e576]: Subject
+            - textbox "Subject" [ref=e577]
+          - generic [ref=e578]:
+            - generic [ref=e579]: Message
+            - textbox "Message" [ref=e580]
+          - button "Open email draft" [ref=e581] [cursor=pointer]:
+            - text: Open email draft
+            - generic [aria-hidden] [ref=e582]: ↗
+  - contentinfo [ref=e583]:
+    - generic [ref=e584]:
+      - link "HK — back to homepage" [ref=e585] [cursor=pointer]:
+        - /url: "#home"
+        - text: HK.
+      - paragraph [ref=e586]: Designed and built with care.
+      - link "Back to top" [ref=e587] [cursor=pointer]:
+        - /url: "#home"
+        - text: Back to top ↑
+      - generic [ref=e588]: © 2026 Habeeb Kehinde

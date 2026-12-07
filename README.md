@@ -1,6 +1,6 @@
 # Habeeb Kehinde — Portfolio
 
-A light, responsive React + TypeScript + Vite portfolio with a white/grey/teal palette, keyboard focus styles, reduced-motion support, and subtle scroll-reveal effects.
+A responsive React + TypeScript + Vite portfolio with a dark glassmorphism theme, keyboard focus styles, reduced-motion support, animated project cards, and accessible project previews.
 
 ## Requirements
 
@@ -26,14 +26,14 @@ npm run preview
 ## Project structure
 
 - `src/components/` — page sections and reusable reveal/heading components
-- `src/index.css` — layout, theme, responsive rules and animations
+- `src/index.css` and `src/portfolio-polish.css` — layout, glass theme, responsive rules and animations
 - `public/` — static assets such as your CV PDF and certificate files
 
 ## Before publishing
 
-1. Add `public/Habeeb-Kehinde-CV.pdf` so the hero **Download CV** link works.
+1. Keep the hero CV link pointed at the current public CV destination.
 2. Add certificate PDFs and images under `public/certificates/` (paths are listed in `src/components/Certificates.tsx`).
-3. Replace illustrative project visuals with screenshots when you have them.
+3. Keep the project screenshots in `src/Snapshots/` current; projects without a screenshot use a CSS-built preview.
 4. Google Fonts load from the network; system fonts are used as a fallback.
 
 ## Tailwind note

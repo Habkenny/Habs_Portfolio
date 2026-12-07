@@ -13,7 +13,7 @@ export default function Hero() {
           <div className="hero-actions">
             <a className="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
             <a className="button button-secondary" href="https://habcvhtml.netlify.app/" target="_blank" rel="noopener noreferrer" aria-label="View my CV (opens in a new tab)">View my CV <ArrowUpRight size={16} aria-hidden="true" /></a>
-            <a className="button button-secondary" href="mailto:Habkenny2@gmail.com">Contact me <ArrowDownRight size={16} aria-hidden="true" /></a>
+            <a className="button button-secondary" href="mailto:habkenny2@gmail.com">Contact me <ArrowDownRight size={16} aria-hidden="true" /></a>
           </div>
           <div className="hero-meta"><span><span className="meta-icon" aria-hidden="true">⌖</span>Sheffield, United Kingdom</span><span><span className="meta-icon" aria-hidden="true">&lt;/&gt;</span>React · JavaScript · TypeScript</span></div>
         </Reveal>
